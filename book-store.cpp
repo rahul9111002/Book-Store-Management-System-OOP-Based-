@@ -1,3 +1,6 @@
+// Book Store Management System
+// Developed using OOP concepts in C++
+// Author: Rahul Dewase
 #include <iostream>
 #include <vector>
 #include <string>
